@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it and the relevant manuscript below."
+title: "Classical Virtual Omics: a port-Hamiltonian digital twin of the cell"
+abstract: >-
+  A Python library and reproducible experiment suites for a port-Hamiltonian
+  digital twin of cellular dynamics learned from multi-omic measurements. The
+  package provides the twin and its edit algebra, viability conditions,
+  holonomy and friction geometry, a module library for cell types as
+  deformations, six mechanistic disease generators with therapy as inversion,
+  and a graph-neural-network port-Hamiltonian surrogate trained on mouse-liver
+  circadian tri-omic data.
+type: software
+authors:
+  - family-names: Sigdel
+    given-names: Dibakar
+  - family-names: Panday
+    given-names: Namuna
+version: 0.1.0
+license: Apache-2.0
+repository-code: "https://github.com/quantum-omics-foundation/classical-virtual-omics"
+keywords:
+  - systems biology
+  - multi-omics
+  - port-Hamiltonian
+  - digital twin
+  - metriplectic
+  - circadian rhythms
+  - viability
+  - holonomy
+  - graph neural networks
+preferred-citation:
+  type: article
+  title: "Learning the Cellular Dynamics as a Port-Hamiltonian System: A Composite Multi-Clock GNN-Surrogate for Multi-Omics Circadian Cell Biology"
+  authors:
+    - family-names: Sigdel
+      given-names: Dibakar
+    - family-names: Panday
+      given-names: Namuna
+  year: 2026
+  journal: bioRxiv
+  doi: 10.64898/2026.07.11.737972
+  url: "https://doi.org/10.64898/2026.07.11.737972"

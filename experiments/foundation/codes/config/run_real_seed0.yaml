@@ -1,0 +1,24 @@
+# Run config: Real-data draft, seed 0
+# Used by: train_surrogate.py
+# Result: experiments/real/
+
+source: real
+epochs: 300
+seed: 0
+total_hours: 48   # 48-hour circadian window (2 cycles)
+batch_size: 48
+
+# Data (derived bundles under data/real/derived/; see data/real/PROVENANCE.md)
+# transcriptome: GEO GSE54650 (Zhang et al. 2014, PNAS 111:16219)
+# proteome:      Robles, Cox & Mann 2014, PLoS Genet 10:e1004047 (SILAC + Table S4)
+# metabolome:    Metabolomics Workbench ST002079 (Baylor)
+# nodes: 40 genomics + 35 proteome + 25 metabolome = 100 total
+
+# Output paths (set automatically by train_surrogate.py based on --source)
+# checkpoints: experiments/real/checkpoints/model_seed0.pt
+# plots:       experiments/real/plots/
+# matrices:    experiments/real/matrices/
+
+# Hardware: Mac CPU (no GPU)
+# Runtime: ~14 min (seed 0, including one-time import/font-cache overhead)
+# Date: 2026-07

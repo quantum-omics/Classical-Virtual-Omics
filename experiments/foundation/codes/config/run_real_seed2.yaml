@@ -1,0 +1,9 @@
+# Run config: Real-data draft, seed 2
+# Identical to run_real_seed0.yaml except seed.
+source: real
+epochs: 300
+seed: 2
+total_hours: 48
+batch_size: 48
+# Hardware: Mac CPU — ~3 min
+# Date: 2026-07

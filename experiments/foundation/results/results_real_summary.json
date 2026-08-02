@@ -1,0 +1,49 @@
+{
+  "ladder": {
+    "pergene_r": {
+      "mean": -0.058,
+      "sd": 0.0589
+    },
+    "spearman": {
+      "mean": -0.0437,
+      "sd": 0.0945
+    },
+    "held_rmse": {
+      "mean": 0.3242,
+      "sd": 0.0002
+    },
+    "energy_r": {
+      "mean": 0.79,
+      "sd": 0.0857
+    },
+    "auroc": {
+      "mean": 0.941,
+      "sd": 0.0119
+    },
+    "z": {
+      "mean": 5.63,
+      "sd": 1.1913
+    },
+    "passivity": {
+      "mean": -0.0018,
+      "sd": 0.0008
+    },
+    "casc_rmse": {
+      "mean": 2.4,
+      "sd": 0.0141
+    },
+    "pred_lag": {
+      "mean": 5.6867,
+      "sd": 0.034
+    },
+    "meas_obs": 4.9,
+    "cascade_pairs": 27,
+    "n_seeds": 3,
+    "epochs": 300,
+    "total_hours": 48,
+    "internal_cascade": "not scoreable (too few rhythmic pairs; metabolome sampling limit)"
+  },
+  "source": "real",
+  "run": "run_repr_seed{0,1,2} current code",
+  "note": "per-gene r is non-significant (k_deg is a layer-level prior; predicted-lag SD ~0.15h)"
+}

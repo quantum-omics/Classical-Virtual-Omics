@@ -1,0 +1,104 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "classical-virtual-omics"
+version = "0.1.0"
+description = "A port-Hamiltonian digital twin of the cell, learned from multi-omic data"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Dibakar Sigdel" },
+    { name = "Namuna Panday" },
+]
+maintainers = [
+    { name = "Quantum Omics Foundation" },
+]
+keywords = [
+    "systems-biology",
+    "multi-omics",
+    "port-Hamiltonian",
+    "digital-twin",
+    "circadian",
+    "dynamical-systems",
+    "metriplectic",
+    "graph-neural-networks",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "Topic :: Scientific/Engineering :: Physics",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+
+# The theory, atlas and diseases suites need only these four. Torch is required
+# by the learned surrogate (cvomics.models) and the foundation suite.
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.11",
+    "pandas>=2.0",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+# The learned surrogate: models, training, and the foundation manuscript.
+models = [
+    "torch>=2.1",
+    "scikit-learn>=1.3",
+]
+# Reading the raw supplements when rebuilding the measurement cache.
+data = [
+    "openpyxl>=3.1",
+    "h5py>=3.9",
+]
+notebooks = ["jupyter", "ipykernel", "nbformat>=5.1"]
+dev = ["pytest>=7.4", "pytest-cov", "black>=24.1", "ruff>=0.3", "mypy>=1.8"]
+docs = [
+    "mkdocs-material>=9.5",
+    "mkdocstrings[python]>=0.24",
+    "pymdown-extensions>=10.7",
+]
+all = ["classical-virtual-omics[models,data,notebooks,dev,docs]"]
+
+[project.urls]
+Repository = "https://github.com/quantum-omics-foundation/classical-virtual-omics"
+Documentation = "https://quantum-omics-foundation.github.io/classical-virtual-omics"
+
+[tool.setuptools.packages.find]
+include = ["cvomics*"]
+exclude = ["experiments*", "manuscripts*", "legacy*", "notebooks*", "docs*", "tests*"]
+
+[tool.black]
+line-length = 100
+target-version = ["py310"]
+
+[tool.ruff]
+line-length = 100
+exclude = ["legacy", "notebooks", "experiments/generative-omics/hf_bundle"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+
+[tool.ruff.lint.per-file-ignores]
+# __init__.py re-exports the public API; those imports are the point.
+"cvomics/**/__init__.py" = ["F401"]
+# Experiment scripts import the symbols a reader expects to see named at the
+# top, even where a particular run does not reference every one.
+"experiments/**/*.py" = ["F401", "E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --tb=short"
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.mypy]
+python_version = "3.10"
+ignore_missing_imports = true
+exclude = "(legacy|notebooks|experiments/generative-omics/hf_bundle)/"
