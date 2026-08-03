@@ -18,7 +18,7 @@
 A physics-inspired **port-Hamiltonian system learned from multi-omic data**,
 serving as a digital twin of the cell. The state evolves as
 
-$$\dot{x} = \big(J(x) - R(x)\big)\,\nabla H(x) + G(x)\,u(t)$$
+$$\dot{x} = (J(x) - R(x)) \nabla H(x) + G(x) u(t)$$
 
 | Object | Constraint | Role |
 |---|---|---|
