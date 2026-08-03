@@ -1,103 +1,266 @@
-# ── Python ───────────────────────────────────────────────────────────────────
+# Byte-compiled / optimized / DLL files
 __pycache__/
-*.py[cod]
+*.py[codz]
 *$py.class
+.DS_Store
+.env
+.venv*
+
+
+# C extensions
 *.so
+
+# Distribution / packaging
 .Python
 build/
+develop-eggs/
 dist/
-*.egg-info/
-*.egg
+downloads/
+eggs/
 .eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
 .installed.cfg
+*.egg
 MANIFEST
 
-# ── Environments ─────────────────────────────────────────────────────────────
-.venv*/
-venv/
-env/
-ENV/
-.env
+# PyInstaller
+#   Usually these files are written by a python script from a template
+#   before PyInstaller builds the exe, so as to inject date/other infos into it.
+*.manifest
+*.spec
 
-# ── Testing and typing ───────────────────────────────────────────────────────
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
 .coverage
 .coverage.*
+.cache
+nosetests.xml
 coverage.xml
-htmlcov/
+*.cover
+*.py.cover
 .hypothesis/
+.pytest_cache/
+cover/
 
-# ── OS and editor ────────────────────────────────────────────────────────────
-.DS_Store
-Thumbs.db
-.idea/
-.vscode/
-*.swp
+# Translations
+*.mo
+*.pot
 
-# ── Measurements: never committed ────────────────────────────────────────────
-# Rebuilt by scripts/fetch_data.py from the accessions recorded in
-# experiments/_shared/data/PROVENANCE.md. The provenance file itself IS tracked.
-experiments/_shared/data/raw/
-!experiments/_shared/data/PROVENANCE.md
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
 
-# ── Model weights: never committed ───────────────────────────────────────────
-# Retrained by experiments/foundation/codes/run_real.sh. Released weights are
-# distributed as versioned release assets, not in the git history.
-*.pt
-*.pth
-*.ckpt
-experiments/*/checkpoints/
-!experiments/*/checkpoints/.gitkeep
+# Flask stuff:
+instance/
+.webassets-cache
 
-# ── Large derived bundles ────────────────────────────────────────────────────
-*.npz
-!experiments/*/data/*.npz
-*.tar.gz
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+.pybuilder/
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+#   For a library or package, you might want to ignore these files since the code is
+#   intended to run in multiple environments; otherwise, check them in:
+# .python-version
+
+# pipenv
+#   According to pypa/pipenv#598, it is recommended to include Pipfile.lock in version control.
+#   However, in case of collaboration, if having platform-specific dependencies or dependencies
+#   having no cross-platform support, pipenv may install dependencies that don't work, or not
+#   install all needed dependencies.
+# Pipfile.lock
+
+# UV
+#   Similar to Pipfile.lock, it is generally recommended to include uv.lock in version control.
+#   This is especially recommended for binary packages to ensure reproducibility, and is more
+#   commonly ignored for libraries.
+# uv.lock
+
+# poetry
+#   Similar to Pipfile.lock, it is generally recommended to include poetry.lock in version control.
+#   This is especially recommended for binary packages to ensure reproducibility, and is more
+#   commonly ignored for libraries.
+#   https://python-poetry.org/docs/basic-usage/#commit-your-poetrylock-file-to-version-control
+# poetry.lock
+# poetry.toml
+
+# pdm
+#   Similar to Pipfile.lock, it is generally recommended to include pdm.lock in version control.
+#   pdm recommends including project-wide configuration in pdm.toml, but excluding .pdm-python.
+#   https://pdm-project.org/en/latest/usage/project/#working-with-version-control
+# pdm.lock
+# pdm.toml
+.pdm-python
+.pdm-build/
+
+# pixi
+#   Similar to Pipfile.lock, it is generally recommended to include pixi.lock in version control.
+# pixi.lock
+#   Pixi creates a virtual environment in the .pixi directory, just like venv module creates one
+#   in the .venv directory. It is recommended not to include this directory in version control.
+.pixi
+
+# PEP 582; used by e.g. github.com/David-OConnor/pyflow and github.com/pdm-project/pdm
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# Redis
+*.rdb
+*.aof
+*.pid
+
+# RabbitMQ
+mnesia/
+rabbitmq/
+rabbitmq-data/
+
+# ActiveMQ
+activemq-data/
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.envrc
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# PyCharm
+#   JetBrains specific template is maintained in a separate JetBrains.gitignore that can
+#   be found at https://github.com/github/gitignore/blob/main/Global/JetBrains.gitignore
+#   and can be added to the global gitignore or merged into this file.  For a more nuclear
+#   option (not recommended) you can uncomment the following to ignore the entire idea folder.
+# .idea/
+
+# Abstra
+#   Abstra is an AI-powered process automation framework.
+#   Ignore directories containing user credentials, local state, and settings.
+#   Learn more at https://abstra.io/docs
+.abstra/
+
+# Visual Studio Code
+#   Visual Studio Code specific template is maintained in a separate VisualStudioCode.gitignore 
+#   that can be found at https://github.com/github/gitignore/blob/main/Global/VisualStudioCode.gitignore
+#   and can be added to the global gitignore or merged into this file. However, if you prefer, 
+#   you could uncomment the following to ignore the entire vscode folder
+# .vscode/
+# Temporary file for partial code execution
+tempCodeRunnerFile.py
+
+# Ruff stuff:
+.ruff_cache/
+
+# PyPI configuration file
+.pypirc
+
+# Marimo
+marimo/_static/
+marimo/_lsp/
+__marimo__/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# --- BioPhasor project-specific ---
+# Real data cache (re-downloadable via experiments/realdata_feasibility/biophasor_realdata_loader.py)
+# Matches top-level data/ AND nested experiments/**/data/
+data/
+# Heavy data / model artifacts — keep code + small result figures/JSON, exclude large binaries
 *.h5
 *.hdf5
-
-# ── Suite outputs ────────────────────────────────────────────────────────────
-# results/*.json ARE tracked: the number guard checks the manuscript against
-# them, so a clone must be able to run the guard without rerunning the suite.
-experiments/*/results/*.tmp
-experiments/*/figs/*.tmp
-
-# Generated synthetic tables are NOT tracked — exp01 of each suite rebuilds them
-# deterministically from the seed in seconds, and they are the bulk of the repo.
-experiments/*/data/*.csv
-
-# Large per-node matrices dumped for inspection; regenerated by the suite.
-experiments/*/results/J_Omics_*.csv
-experiments/*/results/R_Omics_*.csv
-
-# ── Manuscript build products ────────────────────────────────────────────────
-# The .tex sources and figs/ are tracked; compiled PDFs and superseded drafts
-# are not. A PDF in git history is a binary that changes on every recompile.
-manuscripts/**/*.pdf
-manuscripts/**/_archive/
-
-# ── LaTeX build products ─────────────────────────────────────────────────────
+*.h5ad
+*.loom
+*.mtx
+*.tsv.gz
+*.csv.gz
+*.npy
+*.npz
+*.tar
+*.tar.gz
+*.zip
+*.ckpt
+*.pt
+*.pth
+# LaTeX build cruft (if manuscripts are ever colocated)
 *.aux
 *.bbl
 *.blg
-*.log
-*.out
-*.toc
 *.fls
 *.fdb_latexmk
 *.synctex.gz
-*.nav
-*.snm
-*.vrb
 
-# ── Documentation build ──────────────────────────────────────────────────────
-site/
+# Shared raw-data cache (large public datasets — rebuilt via experiments/_shared/common.py)
+experiments/_shared/data/raw/
+experiments/*/data/raw/
+experiments/*/checkpoints/
 
-# ── Jupyter ──────────────────────────────────────────────────────────────────
-.ipynb_checkpoints/
+# ── Not published to GitHub ───────────────────────────────────────────────────
+# The public repository ships the installable `biophasor` package only.
+# Experiments, notebooks, manuscript sources, and built docs are kept local.
 
-# ── Private cloud configuration (project and account identifiers) ────────────
-gcp/
-*.credentials.json
+docs/
+manuscript/
+notebooks/
+*.ipynb
+REPRODUCE.md
+reproduce.sh
